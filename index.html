@@ -1,0 +1,1203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#111111">
+
+<title>Tesla Platform | Welcome</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --black: #111111;
+    --red: #e82127;
+    --white: #ffffff;
+    --gray: #777777;
+    --light: #f7f7f8;
+    --border: #ededed;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
+body {
+    font-family: Inter, sans-serif;
+    background: white;
+    color: var(--black);
+    overflow-x: hidden;
+}
+
+button, a {
+    font-family: inherit;
+    -webkit-tap-highlight-color: transparent;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    width: 100%;
+    height: 85px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    border-bottom: 1px solid #f0f0f0;
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 43px;
+    height: 43px;
+    object-fit: cover;
+    border-radius: 9px;
+}
+
+.logo-text {
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.nav-links a {
+    font-size: 12px;
+    color: #555;
+    transition: .2s;
+}
+
+.nav-links a:hover {
+    color: var(--red);
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.login-btn {
+    font-size: 12px;
+    font-weight: 500;
+    padding: 13px 20px;
+}
+
+.signup-btn {
+    background: var(--black);
+    color: white;
+    padding: 14px 22px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 500;
+    transition: .2s;
+}
+
+.signup-btn:hover {
+    background: var(--red);
+}
+
+.menu-btn {
+    display: none;
+    border: none;
+    background: #f5f5f5;
+    width: 42px;
+    height: 42px;
+    border-radius: 8px;
+    font-size: 21px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 680px;
+    padding: 100px 7% 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    background:
+        radial-gradient(circle at 85% 40%, rgba(232,33,39,.07), transparent 30%),
+        linear-gradient(120deg, #fff 50%, #fafafa 100%);
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--red);
+    background: #fff0f0;
+    padding: 10px 15px;
+    border-radius: 30px;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    margin-bottom: 28px;
+}
+
+.eyebrow span {
+    width: 7px;
+    height: 7px;
+    background: var(--red);
+    border-radius: 50%;
+}
+
+.hero h1 {
+    font-size: clamp(43px, 6vw, 76px);
+    font-weight: 600;
+    letter-spacing: -4px;
+    line-height: 1.08;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: var(--red);
+}
+
+.hero-description {
+    max-width: 480px;
+    font-size: 14px;
+    color: #777;
+    line-height: 2;
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.primary-btn {
+    background: var(--red);
+    color: white;
+    border: none;
+    padding: 17px 27px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+    transition: .2s;
+}
+
+.primary-btn:hover {
+    background: #c71920;
+    transform: translateY(-2px);
+}
+
+.secondary-btn {
+    border: 1px solid #ddd;
+    background: white;
+    padding: 16px 25px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 500;
+    transition: .2s;
+}
+
+.secondary-btn:hover {
+    border-color: var(--black);
+}
+
+.hero-note {
+    margin-top: 35px;
+    font-size: 10px;
+    color: #999;
+}
+
+/* HERO VISUAL */
+
+.hero-visual {
+    width: 43%;
+    max-width: 500px;
+    min-height: 420px;
+    background: linear-gradient(145deg, #171717, #292929 65%, #3a1517);
+    border-radius: 22px;
+    padding: 35px;
+    position: relative;
+    overflow: hidden;
+    color: white;
+    box-shadow: 0 30px 70px rgba(0,0,0,.13);
+}
+
+.hero-visual::before {
+    content: "";
+    position: absolute;
+    width: 330px;
+    height: 330px;
+    border: 1px solid rgba(255,255,255,.13);
+    border-radius: 50%;
+    right: -100px;
+    top: -100px;
+    box-shadow:
+        0 0 0 35px rgba(255,255,255,.025),
+        0 0 0 75px rgba(255,255,255,.025);
+}
+
+.visual-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+}
+
+.visual-label {
+    color: #aaa;
+    font-size: 11px;
+}
+
+.visual-status {
+    background: rgba(75,190,110,.13);
+    color: #8be3a0;
+    padding: 8px 12px;
+    border-radius: 30px;
+    font-size: 9px;
+}
+
+.visual-main {
+    margin-top: 70px;
+    position: relative;
+    z-index: 2;
+}
+
+.visual-main p {
+    color: #aaa;
+    font-size: 11px;
+}
+
+.visual-main h2 {
+    font-size: 38px;
+    font-weight: 400;
+    letter-spacing: -2px;
+    margin-top: 12px;
+}
+
+.visual-line {
+    width: 100%;
+    height: 1px;
+    background: rgba(255,255,255,.13);
+    margin: 35px 0 25px;
+}
+
+.visual-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    position: relative;
+    z-index: 2;
+}
+
+.visual-bottom p {
+    font-size: 10px;
+    color: #999;
+    margin-bottom: 9px;
+}
+
+.visual-bottom strong {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.visual-mark {
+    position: absolute;
+    bottom: -25px;
+    right: 20px;
+    font-size: 130px;
+    font-weight: 800;
+    color: rgba(255,255,255,.035);
+    letter-spacing: -12px;
+}
+
+/* INTRO STRIP */
+
+.intro-strip {
+    background: var(--black);
+    color: white;
+    padding: 32px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.intro-strip p {
+    color: #aaa;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.intro-strip strong {
+    color: white;
+    font-weight: 500;
+}
+
+.strip-item {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.strip-icon {
+    width: 40px;
+    height: 40px;
+    background: #242424;
+    color: #ff6469;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+/* FEATURES */
+
+.features {
+    padding: 110px 7%;
+}
+
+.section-label {
+    color: var(--red);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.section-heading {
+    font-size: 37px;
+    font-weight: 500;
+    letter-spacing: -1.5px;
+    line-height: 1.25;
+}
+
+.section-description {
+    color: #888;
+    font-size: 13px;
+    line-height: 1.9;
+    max-width: 500px;
+    margin-top: 15px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 55px;
+}
+
+.feature-card {
+    border: 1px solid var(--border);
+    padding: 30px;
+    border-radius: 13px;
+    transition: .25s;
+}
+
+.feature-card:hover {
+    border-color: #ddd;
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,.04);
+}
+
+.feature-icon {
+    width: 48px;
+    height: 48px;
+    background: #fff0f0;
+    color: var(--red);
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    font-size: 21px;
+    margin-bottom: 25px;
+}
+
+.feature-card h3 {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: #888;
+    font-size: 11px;
+    line-height: 1.9;
+}
+
+/* SECURITY SECTION */
+
+.security {
+    background: #f7f7f8;
+    padding: 100px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.security-content {
+    max-width: 550px;
+}
+
+.security-content p {
+    color: #888;
+    font-size: 13px;
+    line-height: 2;
+    margin-top: 20px;
+}
+
+.security-box {
+    width: 100%;
+    max-width: 400px;
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 15px;
+    padding: 30px;
+}
+
+.security-row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 17px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.security-row:last-child {
+    border: none;
+}
+
+.security-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    background: #f5f5f5;
+    display: grid;
+    place-items: center;
+    font-size: 17px;
+}
+
+.security-row h4 {
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.security-row p {
+    color: #999;
+    font-size: 10px;
+    margin-top: 5px;
+}
+
+/* CTA */
+
+.cta {
+    padding: 100px 7%;
+    text-align: center;
+}
+
+.cta h2 {
+    font-size: clamp(30px, 4vw, 45px);
+    font-weight: 500;
+    letter-spacing: -1.5px;
+}
+
+.cta p {
+    color: #888;
+    font-size: 12px;
+    line-height: 1.8;
+    max-width: 450px;
+    margin: 18px auto 30px;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #111;
+    color: white;
+    padding: 50px 7% 25px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    padding-bottom: 40px;
+}
+
+.footer-description {
+    color: #888;
+    font-size: 11px;
+    line-height: 1.9;
+    max-width: 300px;
+    margin-top: 15px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 45px;
+}
+
+.footer-column h4 {
+    font-size: 11px;
+    margin-bottom: 17px;
+}
+
+.footer-column a {
+    display: block;
+    color: #999;
+    font-size: 10px;
+    margin-bottom: 13px;
+}
+
+.footer-column a:hover {
+    color: white;
+}
+
+.footer-bottom {
+    border-top: 1px solid #292929;
+    padding-top: 22px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    color: #777;
+    font-size: 10px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 1000px) {
+    .hero {
+        gap: 35px;
+    }
+
+    .hero-visual {
+        width: 45%;
+        padding: 25px;
+    }
+
+    .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 750px) {
+    .navbar {
+        height: 72px;
+        padding: 0 5%;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 20px 5%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 22px;
+        border-bottom: 1px solid #eee;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .nav-buttons {
+        margin-left: auto;
+        margin-right: 12px;
+    }
+
+    .login-btn {
+        padding: 10px;
+    }
+
+    .signup-btn {
+        padding: 12px 14px;
+        font-size: 10px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .hero {
+        padding: 75px 6% 65px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 45px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero h1 {
+        font-size: clamp(43px, 10vw, 60px);
+        letter-spacing: -2.5px;
+    }
+
+    .hero-description {
+        font-size: 12px;
+    }
+
+    .hero-visual {
+        width: 100%;
+        max-width: none;
+        min-height: 350px;
+    }
+
+    .visual-main {
+        margin-top: 55px;
+    }
+
+    .intro-strip {
+        padding: 30px 6%;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 25px;
+    }
+
+    .features {
+        padding: 75px 6%;
+    }
+
+    .section-heading {
+        font-size: 30px;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+        margin-top: 35px;
+    }
+
+    .feature-card {
+        padding: 22px 17px;
+    }
+
+    .security {
+        padding: 75px 6%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 35px;
+    }
+
+    .security-box {
+        max-width: none;
+    }
+
+    .cta {
+        padding: 75px 6%;
+    }
+
+    .footer {
+        padding: 40px 6% 22px;
+    }
+
+    .footer-top {
+        flex-direction: column;
+    }
+
+    .footer-links {
+        gap: 55px;
+    }
+}
+
+@media(max-width: 430px) {
+    .logo {
+        gap: 8px;
+    }
+
+    .logo img {
+        width: 36px;
+        height: 36px;
+    }
+
+    .logo-text {
+        font-size: 11px;
+        letter-spacing: 1.5px;
+    }
+
+    .nav-buttons {
+        gap: 3px;
+        margin-right: 8px;
+    }
+
+    .login-btn {
+        font-size: 11px;
+    }
+
+    .signup-btn {
+        padding: 11px 12px;
+    }
+
+    .hero {
+        padding-top: 60px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons a {
+        text-align: center;
+        width: 100%;
+    }
+
+    .hero-visual {
+        min-height: 330px;
+        padding: 22px;
+    }
+
+    .visual-main h2 {
+        font-size: 32px;
+    }
+
+    .intro-strip {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-card {
+        padding: 25px;
+    }
+
+    .footer-links {
+        gap: 35px;
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+    }
+}
+
+@media(max-width: 340px) {
+    .navbar {
+        padding: 0 3%;
+    }
+
+    .logo-text {
+        font-size: 10px;
+    }
+
+    .signup-btn {
+        padding: 10px;
+    }
+
+    .hero h1 {
+        font-size: 37px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header class="navbar">
+
+    <a href="index.html" class="logo">
+        <img src="IMG_3543.JPG" alt="Tesla Platform Logo">
+        <span class="logo-text">PLATFORM</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="#home" onclick="closeMenu()">Home</a>
+        <a href="#features" onclick="closeMenu()">Features</a>
+        <a href="#security" onclick="closeMenu()">Security</a>
+        <a href="#about" onclick="closeMenu()">About</a>
+    </nav>
+
+    <div class="nav-buttons">
+        <a href="login.html" class="login-btn">Log In</a>
+        <a href="create.html" class="signup-btn">Get Started</a>
+    </div>
+
+    <button class="menu-btn" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
+
+</header>
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="eyebrow">
+            <span></span>
+            WELCOME TO TESLA PLATFORM
+        </div>
+
+        <h1>
+            A smarter way to manage your
+            <span>financial experience.</span>
+        </h1>
+
+        <p class="hero-description">
+            Welcome to Tesla Platform. Explore a modern digital account
+            experience designed around simplicity, accessibility, and
+            a more organized way to view your account information.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="create.html" class="primary-btn">
+                Create Your Account &nbsp; →
+            </a>
+
+            <a href="index.html" class="secondary-btn">
+                Sign In to Your Account
+            </a>
+
+        </div>
+
+        <p class="hero-note">
+            Simple interface. Account overview. Digital accessibility.
+        </p>
+
+    </div>
+
+    <!-- DASHBOARD PREVIEW -->
+
+    <div class="hero-visual">
+
+        <div class="visual-top">
+            <span class="visual-label">ACCOUNT OVERVIEW</span>
+            <span class="visual-status">● Platform Preview</span>
+        </div>
+
+        <div class="visual-main">
+            <p>Welcome to your digital experience</p>
+            <h2>Manage with clarity.</h2>
+        </div>
+
+        <div class="visual-line"></div>
+
+        <div class="visual-bottom">
+
+            <div>
+                <p>Platform</p>
+                <strong>Tesla Platform</strong>
+            </div>
+
+            <div>
+                <p>Experience</p>
+                <strong>Digital Account</strong>
+            </div>
+
+        </div>
+
+        <div class="visual-mark">T</div>
+
+    </div>
+
+</section>
+
+<!-- INTRO STRIP -->
+
+<section class="intro-strip">
+
+    <div class="strip-item">
+        <div class="strip-icon">⌂</div>
+        <p><strong>One dashboard</strong><br>Account overview</p>
+    </div>
+
+    <div class="strip-item">
+        <div class="strip-icon">◈</div>
+        <p><strong>Simple interface</strong><br>Easy navigation</p>
+    </div>
+
+    <div class="strip-item">
+        <div class="strip-icon">♧</div>
+        <p><strong>Security awareness</strong><br>Account protection features</p>
+    </div>
+
+    <div class="strip-item">
+        <div class="strip-icon">↗</div>
+        <p><strong>Digital access</strong><br>Designed for convenience</p>
+    </div>
+
+</section>
+
+<!-- FEATURES -->
+
+<section class="features" id="features">
+
+    <p class="section-label">THE PLATFORM EXPERIENCE</p>
+
+    <h2 class="section-heading">
+        Everything starts with<br>a better experience.
+    </h2>
+
+    <p class="section-description">
+        Discover the tools and interface designed to help you
+        access and understand your account information.
+    </p>
+
+    <div class="feature-grid">
+
+        <div class="feature-card">
+            <div class="feature-icon">▥</div>
+            <h3>Account Overview</h3>
+            <p>
+                View your account information and access
+                an organized dashboard from one place.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">⇄</div>
+            <h3>Activity Overview</h3>
+            <p>
+                Explore transaction and activity sections
+                through a clean and structured interface.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">♙</div>
+            <h3>Personal Profile</h3>
+            <p>
+                Access your personal account details
+                and manage your profile information.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">♧</div>
+            <h3>Security Features</h3>
+            <p>
+                Explore account verification and security
+                settings designed to support safer access.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">◷</div>
+            <h3>Account Activity</h3>
+            <p>
+                Review the activity section and understand
+                how your account dashboard is organized.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">⚙</div>
+            <h3>Account Settings</h3>
+            <p>
+                Find your account preferences and
+                available settings in one convenient place.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SECURITY -->
+
+<section class="security" id="security">
+
+    <div class="security-content">
+
+        <p class="section-label">SECURITY & PRIVACY</p>
+
+        <h2 class="section-heading">
+            Your account experience<br>deserves attention.
+        </h2>
+
+        <p>
+            Account security should always be a priority.
+            Tesla Platform includes a dedicated area for account
+            verification and security-related settings.
+            Always protect your login credentials and use
+            trusted devices when accessing your account.
+        </p>
+
+        <a href="create.html" class="primary-btn" style="display:inline-block;margin-top:28px">
+            Get Started →
+        </a>
+
+    </div>
+
+    <div class="security-box">
+
+        <div class="security-row">
+            <div class="security-icon">♙</div>
+            <div>
+                <h4>Personal Account</h4>
+                <p>Individual account interface</p>
+            </div>
+        </div>
+
+        <div class="security-row">
+            <div class="security-icon">✉</div>
+            <div>
+                <h4>Email Verification</h4>
+                <p>Email verification workflow</p>
+            </div>
+        </div>
+
+        <div class="security-row">
+            <div class="security-icon">♧</div>
+            <div>
+                <h4>Security Settings</h4>
+                <p>Account security section</p>
+            </div>
+        </div>
+
+        <div class="security-row">
+            <div class="security-icon">⚙</div>
+            <div>
+                <h4>Account Preferences</h4>
+                <p>Personal account settings</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ABOUT / CTA -->
+
+<section class="cta" id="about">
+
+    <p class="section-label">YOUR DIGITAL EXPERIENCE STARTS HERE</p>
+
+    <h2>Welcome to Tesla Platform.</h2>
+
+    <p>
+        Take the first step. Create an account and explore
+        the platform's digital dashboard experience.
+    </p>
+
+    <a href="create.html" class="primary-btn">
+        Create an Account &nbsp; →
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="footer-top">
+
+        <div>
+            <a href="index.html" class="logo">
+                <img src="IMG_3543.JPG" alt="Tesla Platform Logo">
+                <span class="logo-text">PLATFORM</span>
+            </a>
+
+            <p class="footer-description">
+                A digital platform interface focused on
+                accessibility, account organization, and
+                a simplified user experience.
+            </p>
+        </div>
+
+        <div class="footer-links">
+
+            <div class="footer-column">
+                <h4>Platform</h4>
+                <a href="#home">Home</a>
+                <a href="#features">Features</a>
+                <a href="#security">Security</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Account</h4>
+                <a href="index.html">Log In</a>
+                <a href="create.html">Create Account</a>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <span>© 2026 Tesla Platform. All rights reserved.</span>
+        <span>Digital Platform Experience</span>
+    </div>
+
+</footer>
+
+<script>
+
+/* MOBILE NAVIGATION */
+
+function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("open");
+}
+
+function closeMenu() {
+    document.getElementById("navLinks").classList.remove("open");
+}
+
+/* CLOSE MENU WHEN CLICKING OUTSIDE */
+
+document.addEventListener("click", function(event) {
+
+    const menu = document.getElementById("navLinks");
+    const button = document.querySelector(".menu-btn");
+
+    if (!menu.contains(event.target) && !button.contains(event.target)) {
+        menu.classList.remove("open");
+    }
+
+});
+
+</script>
+
+</body>
+</html>
